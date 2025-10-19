@@ -1,3 +1,4 @@
-soundfile
 matplotlib
+mdct
 PyQt5
+soundfile

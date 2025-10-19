@@ -14,6 +14,8 @@ if __name__ == "__main__":
     data, samplerate = sf.read(flac_path)
 
     # show first second of file
-    plt.plot(data[:samplerate])
+    fig, axs = plt.subplots(2,1, sharex=True)
+    axs[0].plot(data[:samplerate, 0])
+    axs[1].plot(data[:samplerate, 1])
     plt.show()
     pass
